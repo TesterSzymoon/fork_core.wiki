@@ -1,1 +1,0 @@
-Fork Computer 1 is an hobbyist project by Simon Kietla (aka TesterSzymoon). It's monochrome fantasy console (or computer, if you want) with replaceable cartridges system, sprite generator, basic graphic commands and much more.
